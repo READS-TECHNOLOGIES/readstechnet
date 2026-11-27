@@ -165,7 +165,7 @@ class ReadsFooter extends HTMLElement {
     <div class="footer-section">
       <h4>Legal</h4>
       <ul>
-        <li><a href="${prefix}assets/reads-logo.png">Logo</a></li>
+        <li><a href="${prefix}assets/readsbd.png">Logo</a></li>
       </ul>
     </div>
 
